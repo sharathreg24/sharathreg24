@@ -12,5 +12,5 @@ TypeScript · JavaScript · React · Angular · Node.js · RxJS · Apache Solr �
 - Search, performance, and race-condition fixes in data-heavy UIs
 - Accessible, multilingual, SEO-friendly web experiences
 
-📍 Denton, TX (DFW) · Remote
+📍 DFW Area, TX · Remote
 💼 [LinkedIn](https://linkedin.com/in/sharath-ships)
